@@ -1,6 +1,12 @@
-# 2ABT NWB Export Tools
+# Chantranupong-2023-NWB
 
-MATLAB tools for converting processed fiber photometry data from a two-armed bandit task (2ABT) into [NWB (Neurodata Without Borders)](https://www.nwb.org/) format and uploading to [DANDI Archive](https://dandiarchive.org/).
+NWB export tools for the fiber photometry data from:
+
+> Chantranupong L, Beron CC, Zimmer JA, Wen MJ, Wang W, Sabatini BL. **Dopamine and glutamate regulate striatal acetylcholine in decision-making.** *Nature* 621, 577-585 (2023).
+>
+> - **DOI:** [10.1038/s41586-023-06492-9](https://doi.org/10.1038/s41586-023-06492-9)
+> - **PMID:** [37557915](https://pubmed.ncbi.nlm.nih.gov/37557915/)
+> - **PMCID:** [PMC10511323](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10511323/)
 
 **Dandiset:** [001767](https://dandiarchive.org/dandiset/001767)
 
